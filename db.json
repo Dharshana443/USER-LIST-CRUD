@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Atlantic IT Solutions",
+      "phone": "251-911-603566",
+      "email": "info@atlanticpic.com",
+      "location": "Weibo Sefer, Addis Ababa"
+    },
+    {
+      "id": "2",
+      "name": "Pasqua Giuseppe Aluminum & Metal Works PLC",
+      "phone": "251-114-420700",
+      "email": "info@pasquagiuseppe.com",
+      "location": "Next to St. Joseph Church, Addis Ababa"
+    },
+    {
+      "id": "3",
+      "name": "adracha.com - Ethiopian Business Directory",
+      "phone": "251-911-603566",
+      "email": "info@adracha.com",
+      "location": "Weibo Sefer, Addis Ababa"
+    },
+    {
+      "id": "4",
+      "name": "CGF Business Group",
+      "phone": "251-114-166268",
+      "email": "cgfbgl@yahoo.com",
+      "location": "KrisonSub-city, Wereda 06, Gotera Ares, Babéer Tower 6th Floor"
+    },
+    {
+      "id": "d52d",
+      "name": "Tinu",
+      "phone": "35467289",
+      "email": "tinu@gmail.com",
+      "location": "manjapra"
+    }
+  ]
+}
